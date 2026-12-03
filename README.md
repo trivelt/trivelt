@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Maciej 👋
 
-<!--
-**trivelt/trivelt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Software Engineer | AI-First | Product-Minded**
 
-Here are some ideas to get you started:
+I enjoy solving complex problems, designing reliable systems
+and building software that makes a real difference.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of what I build, both professionally and for fun, lives in private repositories.
+
+## Find me online
+
+📄 **[Interactive CV](https://cv.michalec.pro)** — my experience, skills and professional background
+
+---
+
+- 💻 [Geeky Personal Website](https://michalec.pro) — terminal-style website
+- ✍️ [PolyDev.PL](https://polydev.pl) — my tech blog (in Polish)
+- 🧪 [Trivelt.NET](https://trivelt.net) — fun side projects (under construction)

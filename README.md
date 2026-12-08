@@ -11,6 +11,8 @@ Most of what I build, both professionally and for fun, lives in private reposito
 
 📄 **[Interactive CV](https://cv.michalec.pro)** — my experience, skills and professional background
 
+🤖 **[Maci.AI](https://ai.michalec.pro)** — explore my professional background through a conversation with my AI agent
+
 ---
 
 - 💻 [Geeky Personal Website](https://michalec.pro) — terminal-style website
